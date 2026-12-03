@@ -70,7 +70,7 @@
 
 加一篇新随笔 = 写中英文两个 md + 在 `index.json` 加一条（默认 zh/en 标题都要填）。如果用户明确要求中文单语，则只写中文 md 和中文索引字段。
 
-**发布日期纪律**：`index.json` 里的 `ts` 是文章的正式发布时间，**发布后永不修改**（修订正文可以，改 `ts` 不行）。详情页会显示「发布于 YYYY年M月D日」。不可篡改性由 git 公开历史背书——仓库 `github.com/diaojz/chengbei` 是公开的，任何对 `ts` 的改动都会留下带时间戳的 commit 记录，等于公开的审计链。
+**发布日期纪律**：`index.json` 里的 `ts` 是文章的正式发布时间，**发布后永不修改**（修订正文可以，改 `ts` 不行）。详情页会显示「发布于 YYYY年M月D日」。不可篡改性由 git 公开历史背书——仓库 `github.com/diaojz/chengbei-site` 是公开的，任何对 `ts` 的改动都会留下带时间戳的 commit 记录，等于公开的审计链。
 
 ---
 
@@ -120,7 +120,7 @@
 - 修正旧说法：N/5 不能直接证明 WebSocket 失败；官方参考中的 `stream_max_retries` 是 SSE 流中断重试次数；不再统一增加重试、超时或要求按固定版本门槛升级。
 - ChatGPT 订阅、API Key 和第三方 provider 必须保留各自认证及端点；登录状态不能仅凭旧字段判断。TOML 解析通过也不等于字段受支持、配置已加载或故障已解决。
 - 官方核对来源：[配置参考](https://developers.openai.com/codex/config-reference/)、[基础配置](https://developers.openai.com/codex/config-basic/)、[认证](https://developers.openai.com/codex/auth/)。后续更新需重新核对当前版本，不能把本次资料快照当作永久结论。
-- 发布提交：`2353867`；[GitHub Pages 部署 39195033263](https://github.com/diaojz/chengbei/actions/runs/39195033263) 成功。发布前现有 9 项测试、构建通过；发布后用带版本参数的线上请求确认更新日期、新提示词和修正说明已返回。
+- 发布提交：`2353867`；[GitHub Pages 部署 39195033263](https://github.com/diaojz/chengbei-site/actions/runs/39195033263) 成功。发布前现有 9 项测试、构建通过；发布后用带版本参数的线上请求确认更新日期、新提示词和修正说明已返回。
 - 验证边界：上述验证证明文章已发布；不代表已在读者设备上修复 Codex，也未完成桌面和手机的浏览器可视验收。
 
 ## 访问统计（GoatCounter）
@@ -209,7 +209,7 @@ git add -A
 git commit -m "..."
 git push
 # 看部署进度：
-gh run watch --repo diaojz/chengbei
+gh run watch --repo diaojz/chengbei-site
 ```
 
 ## 改了代码必跑

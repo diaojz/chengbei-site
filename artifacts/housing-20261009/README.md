@@ -81,7 +81,7 @@ git diff --check
 
 - `95a0300`：文章、双语图表、复算资料与阅读样式。
 - `99fc0a7`：统一 CSV 换行格式。
-- [GitHub Pages 部署 37916836418](https://github.com/diaojz/chengbei/actions/runs/37916836418)：成功，部署提交 `99fc0a78bd07b5cf217f959944c60bf7cbbe2d9c`；2026-10-10 已重新查询确认。
+- [GitHub Pages 部署 37916836418](https://github.com/diaojz/chengbei-site/actions/runs/37916836418)：成功，部署提交 `99fc0a78bd07b5cf217f959944c60bf7cbbe2d9c`；2026-10-10 已重新查询确认。
 - 发布时 `npm run check`、9 项测试、`npm run build` 通过；静态产物中每种语言各 3 张图，未发现裸露的 Markdown 加粗标记，下载文件存在。
 - 发布后中英文正文、文章列表均 HTTP 200；6 张图片与 JSON/CSV 下载文件均 HTTP 200，内容哈希与本地文件一致。
 - 6 张图逐张查看，中文关键数字及注释另外以 200% 裁切复核。

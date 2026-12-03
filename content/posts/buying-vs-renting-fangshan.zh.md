@@ -107,4 +107,4 @@
 - **未计项目：** 买卖税费、中介费、装修、差异化持有成本、出租收入、通胀与资金投资收益。本文是名义现金账，不是完整投资回报率测算。
 - **计算方法：** 每笔贷款月供 `A = P × r ÷ [1 − (1 + r)^(-n)]`，其中 `P` 是初始本金，`r` 是月利率，`n = 240`。每月利息＝期初本金×月利率；当月归还本金＝月供−利息。逐月计算后，另用余额闭式公式交叉核对。展示金额四舍五入，合计使用未舍入数据。
 
-[下载测算参数与结果 JSON](/assets/img/posts/buying-vs-renting-fangshan/scenario.json) · [下载两笔贷款逐期明细 CSV](/assets/img/posts/buying-vs-renting-fangshan/repayment-scenario.csv) · [查看复算脚本](https://github.com/diaojz/chengbei/blob/main/artifacts/housing-20261009/reproduce.py)
+[下载测算参数与结果 JSON](/assets/img/posts/buying-vs-renting-fangshan/scenario.json) · [下载两笔贷款逐期明细 CSV](/assets/img/posts/buying-vs-renting-fangshan/repayment-scenario.csv) · [查看复算脚本](https://github.com/diaojz/chengbei-site/blob/main/artifacts/housing-20261009/reproduce.py)

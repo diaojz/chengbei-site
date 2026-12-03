@@ -10,7 +10,7 @@ This file provides guidance to AI coding agents (Claude Code / Codex) working in
 
 ## 仓库定位
 
-城北个人站（[chengbei.org](https://chengbei.org)），独立 git 仓 `github.com/diaojz/chengbei`（**公开**）。当前默认站点为 **Astro + TypeScript + Markdown + Pagefind** 静态构建；经典版及独立旧页保留 HTML / CSS / JS。push 到 `main` 后由 GitHub Actions 安装依赖、测试、构建并部署 GitHub Pages。
+城北个人站（[chengbei.org](https://chengbei.org)），独立 git 仓 `github.com/diaojz/chengbei-site`（**公开**）。当前默认站点为 **Astro + TypeScript + Markdown + Pagefind** 静态构建；经典版及独立旧页保留 HTML / CSS / JS。push 到 `main` 后由 GitHub Actions 安装依赖、测试、构建并部署 GitHub Pages。
 
 站点身份是**独立开发者**——全站（含文章正文、课件页）**禁止出现「讲师 / Instructor」字眼**，需要表达教课角色时用「讲课的人」「我」等中性/第一人称表述（2026-06-12 用户定规，已全站清理过一轮）。
 
@@ -30,7 +30,7 @@ node -c js/shaders.js && node -c js/stats.js
 python3 -c "import json; json.load(open('content/data.json')); json.load(open('content/posts/index.json'))"
 
 # 发布 = 直接 push main，看部署进度：
-gh run watch --repo diaojz/chengbei
+gh run watch --repo diaojz/chengbei-site
 # 部署后线上验证注意 CDN 缓存（js 缓存约 10 分钟），用 ?v=时间戳 绕过
 ```
 
