@@ -36,6 +36,7 @@
       }
     } catch (_) {}
   </script>
+<link rel="icon" href="/assets/brand/diaoye-logo.svg" type="image/svg+xml">
 </head>
 <body class="light leaves">
   <a class="layout-switch-classic" href="/" data-layout-switch data-target-layout="product" data-storage-key="chengbei-layout" aria-label="切换到新版布局">
@@ -46,8 +47,10 @@
 
     <!-- Col 1 — 身份 -->
     <div class="col col-1">
-      <!-- logo：CBEI（Chengbei 取四字母），每个字母点击切一个主题 -->
-      <svg class="logo" viewBox="0 0 120 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="CBEI">
+      <!-- 个人标志 + logo：CBEI（Chengbei 取四字母），每个字母点击切一个主题 -->
+      <div class="logo logo-row">
+      <img class="logo-diaoye" src="/assets/brand/diaoye-logo.svg" alt="刁爷" width="28" height="28">
+      <svg class="logo-svg" viewBox="0 0 120 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="CBEI">
         <g class="logo-letter" data-mode="day">
           <text x="0" y="28" fill="black" font-family="Fragment Mono, monospace" font-size="28" font-weight="500">C</text>
         </g>
@@ -61,6 +64,7 @@
           <text x="90" y="28" fill="black" font-family="Fragment Mono, monospace" font-size="28" font-weight="500">I</text>
         </g>
       </svg>
+      </div>
 
       <p data-i18n="intro"></p>
 

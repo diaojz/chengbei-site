@@ -89,7 +89,7 @@ body.rain {
   --read: #15191e;
   --read-soft: #4c545c;
 }
-body.rain .logo            { filter: none; }
+body.rain .logo-svg        { filter: none; }
 body.rain a                { text-decoration-color: #a0a8b0; }
 body.rain a:hover          { color: #000; text-decoration-color: #606870; }
 body.rain .video-btn:hover,
@@ -107,7 +107,7 @@ body.light {
   --read: #2a2620;          /* 暖深灰，比纯黑柔和护眼 */
   --read-soft: #7a7268;
 }
-body.light .logo            { filter: none; }
+body.light .logo-svg        { filter: none; }
 body.light a                { text-decoration-color: #b0b0b0; }
 body.light a:hover          { color: #000; text-decoration-color: #606060; }
 body.light .video-btn:hover,
@@ -142,11 +142,26 @@ body.light .voice-play-btn:hover { color: #000; }
    Col 1 — 身份
    ────────────────────────────────────────────── */
 .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 28px;
+  margin-bottom: 32px;
+}
+
+.logo-diaoye {
+  display: block;
+  width: 28px;
+  height: 28px;
+  border-radius: 7px;
+  flex: 0 0 auto;
+}
+
+.logo-svg {
   display: block;
   height: 28px;
   width: auto;
   filter: invert(1);
-  margin-bottom: 32px;
 }
 
 p { margin-bottom: 32px; }
